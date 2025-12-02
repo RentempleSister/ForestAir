@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Forest Air • Nature-Based Schooling • Aurelia Rupert</title>
+  <style>
+    :root {
+      --green-dark: #0a3d2e;
+      --green-mid: #1a5f3d;
+      --green-light: #2d8a5c;
+      --cream: #f5f0e6;
+      --brown: #8b6f47;
+      --accent: #a8d5ba;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to bottom, #0f2b1f, #0a3d2e);
+      color: var(--cream);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+      line-height: 1.7;
+    }
+    header { text-align: center; margin-bottom: 60px; }
+    .logo { width: 280px; height: 280px; margin: 0 auto 30px; }
+    h1 { font-size: 4.8rem; letter-spacing: 5px; margin-top: -20px; }
+    h2 { font-size: 1.9rem; color: var(--green-light); margin-bottom: 50px; }
+    .content { max-width: 800px; text-align: center; font-size: 1.3rem; margin-bottom: 70px; }
+    .content p { margin-bottom: 22px; opacity: 0.92; }
+
+    /* Zoom Classes Section */
+    .classes {
+      max-width: 900px;
+      width: 100%;
+      margin: 60px auto;
+    }
+    .classes h3 {
+      font-size: 2.4rem;
+      text-align: center;
+      margin-bottom: 50px;
+      color: var(--accent);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .class-card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 16px;
+      padding: 28px 22px;
+      text-align: center;
+      transition: transform 0.3s, background 0.3s;
+      border: 1px solid rgba(165,213,186,0.2);
+    }
+    .class-card:hover {
+      transform: translateY(-10px);
+      background: rgba(255,255,255,0.12);
+    }
+    .class-card h4 {
+      font-size: 1.5rem;
+      margin: 15px 0;
+      color: var(--accent);
+    }
+    .class-card p {
+      font-size: 1.05rem;
+      opacity: 0.9;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--green-light);
+      color: #fff;
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: var(--accent);
+      color: var(--green-dark);
+      transform: scale(1.05);
+    }
+    .socials { margin: 80px 0 40px; }
+    .socials a { color: var(--green-light); margin: 0 18px; font-size: 1.5rem; text-decoration: none; }
+    .socials a:hover { color: var(--cream); }
+    footer { margin-top: auto; padding-top: 50px; opacity: 0.7; font-size: 0.9rem; }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 3.2rem; }
+      .logo { width: 220px; height: 220px; }
+      .classes h3 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Forest Air SVG Logo (same beautiful forest design) -->
+    <div class="logo">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0f3d2a"/>
+            <stop offset="100%" stop-color="#1a5f3d"/>
+          </linearGradient>
+        </defs>
+        <circle cx="200" cy="200" r="190" fill="url(#grad)" opacity="0.9"/>
+        <g fill="#0a3d2e" opacity="0.95">
+          <polygon points="200,80 170,140 230,140" />
+          <polygon points="200,120 165,190 235,190" />
+          <polygon points="200,170 155,250 245,250" />
+          <rect x="185" y="250" width="30" height="100" rx="8"/>
+        </g>
+        <ellipse cx="200" cy="380" rx="220" ry="60" fill="#0a3d2e" opacity="0.6"/>
+        <ellipse cx="200" cy="360" rx="250" ry="70" fill="#1a5f3d" opacity="0.3"/>
+        <text x="200" y="305" font-family="Georgia, serif" font-size="48" fill="#f5f0e6" text-anchor="middle" font-weight="bold" letter-spacing="6">
+          Forest Air
+        </text>
+      </svg>
+    </div>
+
+    <h1>Aurelia Rupert</h1>
+    <h2>Founder & Lead Educator • Forest Air School</h2>
+  </header>
+
+  <section class="content">
+    <p>Forest Air is a nature-based online school that brings the wisdom, calm, and curiosity of the forest into children’s education.</p>
+    <p>Live small-group classes, forest-school philosophy, and real connection — all from home.</p>
+  </section>
+
+  <!-- ZOOM CLASSES SECTION – just replace the links with your real Zoom URLs -->
+  <section class="classes">
+    <h3>Live Zoom Classes This Week</h3>
+    <div class="grid">
+      <div class="class-card">
+        <h4>Forest Storytime (Ages 4–7)</h4>
+        <p>Mon & Thu • 10:00 AM EST</p>
+        <a href="https://us06web.zoom.us/j/YOUR_ZOOM_LINK_HERE" class="btn" target="_blank">Join Class</a>
+      </div>
+      <div class="class-card">
+        <h4>Nature Science Lab (Ages 8–11)</h4>
+        <p>Tue & Fri • 1:00 PM EST</p>
+        <a href="https://us06web.zoom.us/j/YOUR_ZOOM_LINK_HERE" class="btn" target="_blank">Join Class</a>
+      </div>
+      <div class="class-card">
+        <h4>Mindful Forest Walk (All Ages)</h4>
+        <p>Wednesday • 4:30 PM EST</p>
+        <a href="https://us06web.zoom.us/j/YOUR_ZOOM_LINK_HERE" class="btn" target="_blank">Join Class</a>
+      </div>
+      <div class="class-card">
+        <h4>Teen Ecology Circle (12–16)</h4>
+        <p>Saturday • 11:00 AM EST</p>
+        <a href="https://us06web.zoom.us/j/YOUR_ZOOM_LINK_HERE" class="btn" target="_blank">Join Class</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="socials">
+    <a href="#">Instagram</a> • 
+    <a href="#">YouTube</a> • 
+    <a href="#">Parent Portal</a> • 
+    <a href="mailto:hello@forestair.school">hello@forestair.school</a>
+  </div>
+
+  <footer>
+    © 2025 Forest Air School • Nature-based learning with Aurelia Rupert
+  </footer>
+
+</body>
+</html>
